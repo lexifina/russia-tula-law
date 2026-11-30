@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tula Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 06:04 UTC, Tula Oblast: Official Internet Portal of Legal Information (region71): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-11-30 06:03 UTC, Tula Oblast: Official Internet Portal of Legal Information (region71): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Tula Oblast: Official Internet Portal of Legal Information (region71)](http://publication.pravo.gov.ru/documents/block/region71) | `zakony-<year>/` | daily | 2026-11-29 06:04 UTC | no change | watched |
+| [Tula Oblast: Official Internet Portal of Legal Information (region71)](http://publication.pravo.gov.ru/documents/block/region71) | `zakony-<year>/` | daily | 2026-11-30 06:03 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 06:02](checks/2026-11.md#ru-pravo-tula-20261130t060213z) | pravo-tula | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 06:03](checks/2026-11.md#ru-pravo-tula-20261129t060355z) | pravo-tula | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:09](checks/2026-11.md#ru-pravo-tula-20261128t060923z) | pravo-tula | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:57](checks/2026-11.md#ru-pravo-tula-20261127t055738z) | pravo-tula | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
