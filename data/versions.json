@@ -1788,12 +1788,21 @@
     },
     {
      "from": "2026-11-06",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-11-29",
+     "status": "replaced",
      "text_as_of": null,
      "units": 86,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region71",
      "sha256": "d650a73f9c68dcef49bb598e9a85e610858bb3d410a6c6a2107b40d871f634d3"
+    },
+    {
+     "from": "2026-11-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 101,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region71",
+     "sha256": "3334ceecd7f2a4ccb237ab30b561f35cf9ae2628787512000901f151a9518f18"
     }
    ]
   }
